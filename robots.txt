@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://xsamratx.github.io/sitemap.xml
